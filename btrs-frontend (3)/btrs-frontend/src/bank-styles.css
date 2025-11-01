@@ -1,0 +1,391 @@
+/* World Bank Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.bank-navbar {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.bank-navbar-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.bank-logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.bank-nav-links {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+}
+
+.bank-nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+}
+
+.bank-nav-links a:hover {
+  background: rgba(255,255,255,0.1);
+  transform: translateY(-2px);
+}
+
+.bank-logout-btn {
+  background: #ff4757;
+  color: white;
+  border: none;
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.bank-logout-btn:hover {
+  background: #ff3838;
+  transform: translateY(-2px);
+}
+
+.bank-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+
+.bank-card {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  margin-bottom: 2rem;
+}
+
+.bank-hero {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  padding: 4rem 2rem;
+  text-align: center;
+  border-radius: 15px;
+  margin-bottom: 2rem;
+}
+
+.bank-hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.bank-hero p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.bank-services {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.bank-service-card {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  transition: all 0.3s;
+  cursor: pointer;
+}
+
+.bank-service-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+.bank-service-icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.bank-service-card h3 {
+  color: #1e3c72;
+  margin-bottom: 0.5rem;
+}
+
+.bank-form {
+  max-width: 500px;
+  margin: 2rem auto;
+}
+
+.bank-form-group {
+  margin-bottom: 1.5rem;
+}
+
+.bank-form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-weight: 500;
+}
+
+.bank-form-group input,
+.bank-form-group select,
+.bank-form-group textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+
+.bank-form-group input:focus,
+.bank-form-group select:focus,
+.bank-form-group textarea:focus {
+  outline: none;
+  border-color: #2a5298;
+}
+
+.bank-btn {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  width: 100%;
+}
+
+.bank-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.bank-btn-secondary {
+  background: #6c757d;
+}
+
+.bank-btn-secondary:hover {
+  background: #5a6268;
+}
+
+.bank-dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+
+.bank-account-card {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.bank-account-card h3 {
+  margin-bottom: 0.5rem;
+  opacity: 0.9;
+}
+
+.bank-account-number {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+}
+
+.bank-balance {
+  font-size: 2.5rem;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+.bank-quick-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.bank-quick-action {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s;
+  border: 2px solid #e0e0e0;
+}
+
+.bank-quick-action:hover {
+  border-color: #2a5298;
+  transform: translateY(-5px);
+}
+
+.bank-quick-action-icon {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  color: #2a5298;
+}
+
+.bank-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+}
+
+.bank-table th,
+.bank-table td {
+  padding: 1rem;
+  text-align: left;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.bank-table th {
+  background: #f8f9fa;
+  font-weight: 600;
+  color: #333;
+}
+
+.bank-table tr:hover {
+  background: #f8f9fa;
+}
+
+.bank-status-success {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.bank-status-pending {
+  color: #ffc107;
+  font-weight: 600;
+}
+
+.bank-status-failed {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.bank-alert {
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.bank-alert-success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.bank-alert-error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+.bank-loan-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+  margin-bottom: 1rem;
+}
+
+.bank-loan-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.bank-loan-status {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.bank-loan-status.approved {
+  background: #d4edda;
+  color: #155724;
+}
+
+.bank-loan-status.pending {
+  background: #fff3cd;
+  color: #856404;
+}
+
+.bank-card-display {
+  background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 15px;
+  min-height: 200px;
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.bank-card-number {
+  font-size: 1.5rem;
+  letter-spacing: 3px;
+  margin: 2rem 0;
+}
+
+.bank-card-details {
+  display: flex;
+  justify-content: space-between;
+}
+
+@media (max-width: 768px) {
+  .bank-navbar-content {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .bank-nav-links {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .bank-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .bank-services {
+    grid-template-columns: 1fr;
+  }
+  
+  .bank-dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+}
